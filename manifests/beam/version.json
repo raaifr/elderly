@@ -1,8 +1,8 @@
 {
     "appName":  "beam",
-    "versionCode":  1,
-    "versionName":  "1.0",
-    "releaseTag":  "beam-v1.0",
-    "apkUrl":  "https://github.com/raaifr/elderly/releases/download/beam-v1.0/app-release.apk",
+    "versionCode":  2,
+    "versionName":  "1.1",
+    "releaseTag":  "beam-v1.1",
+    "apkUrl":  "https://github.com/raaifr/elderly/releases/download/beam-v1.1/app-release.apk",
     "changelog":  "Initial release"
 }
