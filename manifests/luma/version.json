@@ -1,8 +1,8 @@
 {
     "appName":  "luma",
-    "versionCode":  3,
-    "versionName":  "1.2",
-    "releaseTag":  "luma-v1.2",
-    "apkUrl":  "https://github.com/raaifr/elderly/releases/download/luma-v1.2/app-release.apk",
+    "versionCode":  4,
+    "versionName":  "1.21",
+    "releaseTag":  "luma-v1.21",
+    "apkUrl":  "https://github.com/raaifr/elderly/releases/download/luma-v1.21/app-release.apk",
     "changelog":  ""
 }
